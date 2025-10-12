@@ -1,2 +1,5 @@
 # SOMEIP
-SOMEIP 연습
+
+Target ECU : Infineon Tricore TC375
+
+CGW(CCU/VCU) : RaspberryPi 5
